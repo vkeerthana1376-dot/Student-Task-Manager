@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Progress - StudyMate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/progress.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>StudyMate</h2>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="progress.html" class="active">Progress</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            Student Task Manager
+        </div>
+    </div>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>My Progress</h1>
+                <p>Track your academic achievements.</p>
+            </div>
+        </header>
+
+        <section class="progress-banner">
+            <h2>Keep Moving Forward!</h2>
+            <p>Every completed task brings you closer to your goals.</p>
+        </section>
+
+        <h2 class="section-title">Your Performance</h2>
+
+        <section class="progress-stats">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completed">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pending">0</p>
+            </div>
+
+        </section>
+
+        <section class="progress-box">
+            <h2>Overall Completion</h2>
+
+            <h1 id="percentage">0%</h1>
+
+            <div class="progress-track">
+                <div id="progressFill"></div>
+            </div>
+
+            <p id="message">Start completing your tasks!</p>
+        </section>
+
+    </main>
+
+    <script src="js/progress.js"></script>
+
+</body>
+</html>
