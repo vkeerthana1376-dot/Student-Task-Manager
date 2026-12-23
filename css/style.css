@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background: #f7f6fc;
+    color: #29263b;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: white;
+    padding: 30px 20px;
+    position: fixed;
+    border-right: 1px solid #eeeaf5;
+}
+
+.sidebar h2 {
+    color: #8064c8;
+    margin-bottom: 45px;
+}
+
+.sidebar nav a {
+    display: block;
+    text-decoration: none;
+    color: #777;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #eee9fb;
+    color: #8064c8;
+}
+
+.sidebar-footer {
+    position: absolute;
+    bottom: 25px;
+    color: #999;
+    font-size: 12px;
+}
+
+.main-content {
+    margin-left: 240px;
+    padding: 40px;
+    width: calc(100% - 240px);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #888;
+}
+
+.profile {
+    background: #eee9fb;
+    color: #8064c8;
+    padding: 12px 20px;
+    border-radius: 25px;
+}
+
+.welcome-card {
+    background: linear-gradient(120deg, #8064c8, #b69be8);
+    color: white;
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+}
+
+.welcome-card h2 {
+    margin-bottom: 12px;
+}
+
+.section-title {
+    margin-bottom: 20px;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.stat-card h3 {
+    color: #888;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #8064c8;
+}
+
+.recent-section {
+    margin-top: 35px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.recent-section p {
+    color: #888;
+    margin: 12px 0 20px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: #8064c8;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 9px;
+}
+
+.primary-btn:hover {
+    background: #684bb0;
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        width: 150px;
+        padding: 20px 10px;
+    }
+
+    .main-content {
+        margin-left: 150px;
+        width: calc(100% - 150px);
+        padding: 20px 12px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+}
