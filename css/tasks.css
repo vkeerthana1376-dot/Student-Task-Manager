@@ -59,5 +59,36 @@
     .task-form,
     .task-list {
         padding: 18px;
+        
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - StudyMate</title>
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <h1>StudyMate</h1>
+    <h2>Welcome Back!</h2>
+
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <input type="password" id="password" placeholder="Enter password">
+
+    <button onclick="login()">Login</button>
+
+    <p>Don't have an account?
+        <a href="register.html">Register</a>
+    </p>
+</div>
+
+<script src="js/auth.js"></script>
+
+</body>
+</html>
+
     }
 }
