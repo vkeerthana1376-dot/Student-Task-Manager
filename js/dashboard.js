@@ -1,26 +1,25 @@
 function updateDashboard() {
 
-    // Get tasks saved in browser storage
-    let tasks = JSON.parse(
-        localStorage.getItem("studentTasks") || "[]"
-    );
+    const currentUser = JSON.parse(localStorage.getItem("loggedInUser"));
 
-    // Calculate task statistics
-    let total = tasks.length;
+    if (!currentUser) {
+        window.location.href = "login.html";
+        return;
+    }
 
-    let completed = tasks.filter(
-        task => task.completed === true
-    ).length;
+    let tasks = JSON.parse(localStorage.getItem("studentTasks") || "[]");
 
-    let pending = total - completed;
+    tasks = tasks.filter(task => task.userEmail === currentUser.email);
 
-    // Display statistics
+    const total = tasks.length;
+    const completed = tasks.filter(task => task.completed).length;
+    const pending = total - completed;
+
     document.getElementById("totalTasks").textContent = total;
-
     document.getElementById("pendingTasks").textContent = pending;
-
     document.getElementById("completedTasks").textContent = completed;
 }
 
-// Update dashboard when page loads
 document.addEventListener("DOMContentLoaded", updateDashboard);
+
+window.addEventListener("storage", updateDashboard);
